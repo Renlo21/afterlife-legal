@@ -47,6 +47,12 @@
   .error { color: var(--amber); margin: 12px 0 0; }
   .small { font-size: .82rem; color: var(--dim); }
   a { color: var(--cyan); }
+  .shots {
+    display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory;
+    margin: 22px 0; padding-bottom: 8px;
+  }
+  .shots a { flex: 0 0 44%; scroll-snap-align: start; }
+  .shots img { display: block; width: 100%; height: auto; border: 1px solid #2a3238; }
   .trap { position: absolute; left: -9999px; }
   [hidden] { display: none; }
 </style>
@@ -62,6 +68,14 @@
      kind of name you make for yourself.</p>
   <p>AFTERLIFE is a text-based idle RPG for Android. It's a slow climb on purpose, and you're
      getting in early enough to help shape it.</p>
+
+  <div class="shots" aria-label="Screenshots from the game">
+    <a href="playtest-shot1.webp" target="_blank"><img src="playtest-shot1.webp" width="540" height="1080" alt="The home screen in Downtown"></a>
+    <a href="playtest-shot2.webp" target="_blank"><img src="playtest-shot2.webp" width="540" height="1080" alt="Criminal jobs, with pay and risk"></a>
+    <a href="playtest-shot3.webp" target="_blank"><img src="playtest-shot3.webp" width="540" height="1080" alt="The city map and a street encounter"></a>
+    <a href="playtest-shot4.webp" target="_blank"><img src="playtest-shot4.webp" width="540" height="1080" alt="The equipment screen"></a>
+  </div>
+  <p class="small">Swipe to see more. Tap a picture to see it full size.</p>
 
   <section class="panel" id="signup">
     <h2>Request access</h2>
